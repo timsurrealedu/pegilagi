@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx --version)",
+      "Bash(npx create-expo-app *)",
+      "Bash(npx expo *)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(list\\(d['dependencies'].keys\\(\\)\\)\\)\")",
+      "Bash(npx tsc *)",
+      "Bash(npm install *)",
+      "Bash(node -e \"const fs = require\\('./node_modules/expo-file-system/build/index'\\); console.log\\(Object.keys\\(fs\\).filter\\(k=>k.toLowerCase\\(\\).includes\\('encod'\\)\\)\\)\")",
+      "Bash(node scripts/generate-assets.js)"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "jimp": "^1.6.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.36.0"
+  }
+}
